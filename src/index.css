@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Noto Serif", serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+
+  --color-brand-maroon: #8B1D1D;
+  --color-brand-orange: #F58220;
+  --color-brand-charcoal: #383838;
+  --color-brand-bone: #FFF9F4;
+
+  /* Extending Tailwind with the user-provided palette names where possible */
+  --color-surface-bright: #fbf9f8;
+  --color-on-surface-variant: #58413f;
+  --color-primary-container: #8b1d1d;
+  --color-secondary-container: #F58220;
+  --color-surface-container-low: #f6f3f2;
+}
+
+@layer base {
+  body {
+    @apply font-sans text-brand-charcoal bg-white;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+.ambient-shadow {
+  box-shadow: 0px 4px 20px rgba(56, 56, 56, 0.08);
+}
+
